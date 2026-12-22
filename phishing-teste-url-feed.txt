@@ -1,0 +1,10 @@
+https://login-verificacao.example.com/entrar
+https://ofertas-relampago.example.com/produto/12345
+https://atualizar-cadastro.example.com/cliente
+https://pagamento-seguro.example.com/boleto
+https://premio-cliente.example.com/resgatar
+https://login-verificacao.example.com/signin
+https://account-update.example.com/verify
+https://secure-payment.example.com/checkout
+https://prize-winner.example.com/claim
+https://seller-support.example.com/help
